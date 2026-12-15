@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f9fc">
+    <title>CarePoint | Hospital & Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">✚ Care<span>Point</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#services">Services</a>
+        <a href="#appointments">Appointments</a>
+    </nav>
+
+    <a href="#appointments" class="nav-btn">Book Appointment ↗</a>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">✦ YOUR HEALTH, OUR PRIORITY</span>
+
+            <h1>Better Care.<br>
+                <span>Better Life.</span>
+            </h1>
+
+            <p>
+                Quality healthcare, experienced doctors, and
+                compassionate support. Your health deserves
+                the best care.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#appointments" class="primary-btn">
+                    Book an Appointment →
+                </a>
+                <a href="#doctors" class="secondary-btn">
+                    Meet Our Doctors
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <strong>12+</strong>
+                    <span>Specialists</span>
+                </div>
+                <div>
+                    <strong>8+</strong>
+                    <span>Healthcare Services</span>
+                </div>
+                <div>
+                    <strong>24/7</strong>
+                    <span>Patient Support</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <img
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=1000"
+                alt="Doctor providing healthcare"
+            >
+            <div class="floating-card">
+                <span>✚</span>
+                <div>
+                    <strong>Your Health Matters</strong>
+                    <p>Care with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+        <div class="section-heading">
+            <span class="tag">WHAT WE OFFER</span>
+            <h2>Our Healthcare Services</h2>
+            <p>Comprehensive care for your everyday health needs.</p>
+        </div>
+
+        <div class="service-grid">
+            <article class="service-card">
+                <span>🫀</span>
+                <h3>Cardiology</h3>
+                <p>Heart health consultations and cardiac care.</p>
+            </article>
+
+            <article class="service-card">
+                <span>🧠</span>
+                <h3>Neurology</h3>
+                <p>Medical support for brain and nervous system health.</p>
+            </article>
+
+            <article class="service-card">
+                <span>🦴</span>
+                <h3>Orthopedics</h3>
+                <p>Bone, joint and muscle healthcare services.</p>
+            </article>
+
+            <article class="service-card">
+                <span>👶</span>
+                <h3>Pediatrics</h3>
+                <p>Healthcare services for infants and children.</p>
+            </article>
+
+            <article class="service-card">
+                <span>🩺</span>
+                <h3>General Medicine</h3>
+                <p>Regular checkups and general consultations.</p>
+            </article>
+
+            <article class="service-card">
+                <span>🧪</span>
+                <h3>Diagnostics</h3>
+                <p>Basic laboratory and diagnostic services.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section class="section doctors-section" id="doctors">
+        <div class="section-heading">
+            <span class="tag">MEET OUR TEAM</span>
+            <h2>Our Expert Doctors</h2>
+            <p>Find a specialist for your healthcare needs.</p>
+        </div>
+
+        <div class="doctor-controls">
+            <input
+                type="search"
+                id="doctorSearch"
+                placeholder="Search doctor or specialty..."
+            >
+
+            <select id="specialtyFilter">
+                <option value="All">All Specialties</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Neurology">Neurology</option>
+                <option value="Orthopedics">Orthopedics</option>
+                <option value="Pediatrics">Pediatrics</option>
+                <option value="General Medicine">General Medicine</option>
+            </select>
+        </div>
+
+        <div class="doctor-grid" id="doctorGrid"></div>
+
+        <p class="no-doctors" id="noDoctors" hidden>
+            No doctors found. Try another search.
+        </p>
+    </section>
+
+    <!-- APPOINTMENT -->
+    <section class="appointment-section" id="appointments">
+
+        <div class="appointment-info">
+            <span class="tag">EASY ONLINE BOOKING</span>
+            <h2>Your Health Journey<br>Starts Here.</h2>
+
+            <p>
+                Schedule your consultation in a few simple steps.
+                Select a doctor, choose a suitable date and
+                submit your appointment request.
+            </p>
+
+            <div class="info-item">
+                <span>✓</span> Simple appointment booking
+            </div>
+
+            <div class="info-item">
+                <span>✓</span> Choose your preferred doctor
+            </div>
+
+            <div class="info-item">
+                <span>✓</span> View your booking confirmation
+            </div>
+
+            <div class="contact-box">
+                <strong>Need assistance?</strong>
+                <p>Contact our hospital reception.</p>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+            </div>
+        </div>
+
+        <div class="booking-card">
+            <h2>Book Your Appointment</h2>
+            <p class="form-subtitle">Enter your details below.</p>
+
+            <form id="appointmentForm">
+
+                <label for="patientName">Patient Full Name</label>
+                <input type="text" id="patientName"
+                    placeholder="Enter your full name"
+                    maxlength="70" required>
+
+                <label for="patientPhone">Mobile Number</label>
+                <input type="tel" id="patientPhone"
+                    placeholder="10-digit mobile number"
+                    pattern="[6-9][0-9]{9}"
+                    maxlength="10" required>
+
+                <label for="patientEmail">Email Address</label>
+                <input type="email" id="patientEmail"
+                    placeholder="example@email.com" required>
+
+                <label for="doctorSelect">Select Doctor</label>
+                <select id="doctorSelect" required>
+                    <option value="">Choose a doctor</option>
+                </select>
+
+                <div class="form-row">
+                    <div>
+                        <label for="appointmentDate">Appointment Date</label>
+                        <input type="date" id="appointmentDate" required>
+                    </div>
+
+                    <div>
+                        <label for="appointmentTime">Preferred Time</label>
+                        <select id="appointmentTime" required>
+                            <option value="">Select time</option>
+                            <option>09:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>02:00 PM</option>
+                            <option>03:00 PM</option>
+                            <option>04:00 PM</option>
+                            <option>05:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label for="reason">Reason for Visit</label>
+                <textarea id="reason"
+                    placeholder="Briefly describe your concern (optional)"
+                    rows="3" maxlength="300"></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Request Appointment →
+                </button>
+
+                <p class="form-note">
+                    Demo booking only. Confirmation is stored in this browser.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT LIST -->
+    <section class="section my-appointments" id="myAppointments">
+        <div class="section-heading">
+            <span class="tag">YOUR BOOKINGS</span>
+            <h2>My Appointments</h2>
+            <p>View and manage your appointment requests.</p>
+        </div>
+
+        <div id="appointmentList" class="appointment-list"></div>
+    </section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">✚ Care<span>Point</span></a>
+    <p>Healthcare with compassion and care.</p>
+    <p>© 2026 CarePoint Hospital. Demo Website.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
